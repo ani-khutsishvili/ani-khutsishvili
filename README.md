@@ -40,4 +40,4 @@ Containerized machine learning API for housing price prediction on the Californi
 ## Connect
 
 - **GitHub:** [github.com/ani-khutsishvili](https://github.com/ani-khutsishvili)
-- **LinkedIn:** [linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/YOUR-HANDLE)
+- **LinkedIn:** [https://www.linkedin.com/in/ani-khutsishvili25](https://www.linkedin.com/in/ani-khutsishvili25)
